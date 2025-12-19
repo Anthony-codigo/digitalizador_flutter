@@ -1,0 +1,38 @@
+name: flutter_app_foto
+description: App corta para seleccionar/recortar/comprimir imagen, OCR y exportar a Google Drive/Sheets.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.5+1
+
+  http: ^1.6.0
+
+  image_picker: ^1.2.1
+  image_cropper: ^11.0.0
+  flutter_image_compress: ^2.4.0
+
+  google_mlkit_text_recognition: ^0.14.0
+
+  google_sign_in: ^7.2.0
+  googleapis: ^15.0.0
+
+  path_provider: ^2.1.5
+  shared_preferences: ^2.3.2
+
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
